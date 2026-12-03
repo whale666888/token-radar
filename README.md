@@ -1,10 +1,8 @@
 # Token Radar — Build the best token launch radar
 
-[![make.fun bounty](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01)
-<!-- Before submitting, add the repo's own rank and reward badges (owner/repo filled in):
-[![rank](https://make.fun/badge/token-radar-01/whale666888/token-radar/rank.svg)](https://make.fun/bounty/token-radar-01)
-[![reward](https://make.fun/badge/token-radar-01/whale666888/token-radar/reward.svg)](https://make.fun/bounty/token-radar-01)
--->
+[![make.fun · token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/whale666888/token-radar/rank.svg)](https://make.fun/bounty/token-radar-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/whale666888/token-radar/reward.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
 
 A ranked board of the protocols that record no token yet, by what their launch would
 be worth, each with a seven-step farm plan. Model `radar-2`, built from the sealed
